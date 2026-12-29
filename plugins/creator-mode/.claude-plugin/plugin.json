@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
   "name": "creator-mode",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Vietnamese tech content for @chunggtin: researched Threads posts with image cards, and animated TikTok explainers with voiceover, scheduled through Buffer",
   "author": { "name": "chungquantin" }
 }

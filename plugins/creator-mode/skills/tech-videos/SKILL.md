@@ -66,7 +66,7 @@ You cannot hear the audio. Say so, and ask the user to listen before the first o
 
 Write `caption.txt`: two short sentences, one question, five hashtags ending in `#giaithichcongnghe`. Add the row to the workspace `README.md`.
 
-Follow `buffer.md` for permission and posting. One video a day, at the posting times `get_channel` lists, after the last one queued. For TikTok: `schedulingType: "automatic"`, `mode: "customScheduled"`, `dueAt` with `+07:00`, `text` = caption, `assets` = `[{video: {id, metadata: {thumbnailOffset: <cover second × 1000>}}}]`, `metadata` = `{tiktok: {isAiGenerated: true}}` (the voice is AI, so the label stays on).
+Follow `buffer.md` for permission and posting. Two videos a day, morning and afternoon: take each time from Cadence in `buffer.md`. For TikTok: `schedulingType: "automatic"`, `mode: "customScheduled"`, `dueAt` with `+07:00`, `text` = caption, `assets` = `[{video: {id, metadata: {thumbnailOffset: <cover second × 1000>}}}]`, `metadata` = `{tiktok: {isAiGenerated: true}}` (the voice is AI, so the label stays on).
 
 ## 7. Report
 

@@ -45,7 +45,7 @@ Open the PNG. Done when the title fits (about 24 characters a line), nothing ove
 
 ## 5. Schedule
 
-Follow `buffer.md` for permission and posting. For Threads: `schedulingType: "automatic"`, `mode: "addToQueue"`, `text` = caption, `assets` = `[{image: {id, metadata: {altText}}}]`, and
+Follow `buffer.md` for permission and posting. For Threads: `schedulingType: "automatic"`, `mode: "customScheduled"`, `dueAt` = the next gap under Cadence in `buffer.md`, `text` = caption, `assets` = `[{image: {id, metadata: {altText}}}]`, and
 
 `metadata.threads` = `{type: "post", topic: "Tech Threads", thread: [{text: <caption>, assets: <same>}, {text: <source reply>}]}`
 

@@ -22,6 +22,19 @@ Call `list_posts` once per status, with that channel's ID: `["scheduled"]`, `["n
 
 Scheduling publishes to a public account. Schedule when the user's request says to (schedule, fill the slots, post). Otherwise show the finished work and ask once. Permission covers new posts on the channel being worked on. Editing, moving or deleting an existing post, posting immediately, or buying a plan or credits needs its own yes.
 
+## Cadence
+
+The user wants at least one Threads post every day and at least two TikTok videos every day, one in the morning and one in the afternoon, weekends included.
+
+| Channel | Daily times (+07:00) |
+|---|---|
+| Threads | 10:00 |
+| TikTok | 09:30 and 17:30 |
+
+Always use `mode: "customScheduled"` with `dueAt`. Buffer's own queue times skip weekends on Threads and miss mornings or afternoons on TikTok, so `addToQueue` breaks the cadence.
+
+Pick each time from the channel's scheduled, sending and sent posts: take the earliest gap that is at least 30 minutes away. On Threads a gap is a day with no post. On TikTok a gap is a morning (before 12:00) or an afternoon (from 12:00) with no video. Fill gaps before adding days at the end.
+
 ## Posting
 
 Upload with `upload_client_file` (absolute path, 100 MB at most), then `create_post`. If `create_post` fails or times out, run `list_posts` before trying again, so nothing goes out twice.

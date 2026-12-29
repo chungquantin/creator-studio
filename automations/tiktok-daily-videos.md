@@ -18,6 +18,8 @@ The owner has authorised scheduling new videos to the TikTok channel in Buffer, 
 3. New videos = min(free slots, 3) minus the ones finished in step 2. If an earlier finished video still could not be uploaded or scheduled today, make no new ones: stop and report what is blocking it.
 4. Make new videos one at a time, from script to scheduled post, so a run that stops early still leaves complete work. Number each folder one above the highest in the workspace, 11 or higher. Add its README row as soon as the folder exists, with "chưa lên lịch" in the schedule column, and replace that with the date and time once Buffer shows the post.
 
+5. Cadence: at least two videos every day, one in the morning and one in the afternoon. Put each video in the next gap, as Cadence in the skill's buffer.md describes. Report any morning or afternoon in the next three days that still has no video.
+
 ## Voice credits
 Check account_get_usage before the first voice. If the credits left clearly do not cover a script (about 700 for 75 seconds), or a voice fails for lack of credits, keep the script, mark the row "chưa lên lịch, chờ credit ElevenLabs", and stop. If the usage check itself fails, try one voice and go by its result. One take per script: check the run status before ever repeating a call.
 
