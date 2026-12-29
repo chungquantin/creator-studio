@@ -1,0 +1,13 @@
+Bạn bấm phím A, chữ hiện ra gần như ngay lập tức. Nhưng bên trong, tín hiệu vừa đi một vòng khá xa.
+
+Dưới bàn phím là một lưới dây. Một con chip nhỏ quét lưới này liên tục, để tìm phím đang bị bấm.
+
+Máy tính thì cứ hỏi bàn phím: có gì mới không? Phím thường được hỏi khoảng một trăm hai mươi lăm lần mỗi giây. Phím gaming, cỡ một ngàn lần.
+
+Có phím mới, tín hiệu chạy qua bo mạch, tới CPU. Mở nắp ra, bên dưới là miếng silicon, nơi tính toán.
+
+Một nhân tạm dừng việc đang làm, ghi nhận phím A, rồi hệ điều hành đưa nó tới đúng app bạn đang mở.
+
+App vẽ lại chữ, card đồ họa dựng khung hình, và màn hình sáng lên chữ A.
+
+Tất cả thường gói trong khoảng một phần mười giây. Cỡ một cái chớp mắt.

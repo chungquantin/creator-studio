@@ -1,0 +1,13 @@
+Bạn gõ tên một trang web rồi bấm Enter. Chớp mắt sau, trang hiện ra. Nhưng trong lúc đó, máy bạn đã chạy đi hỏi khá nhiều nơi.
+
+Đầu tiên, máy không hiểu tên miền. Nó cần địa chỉ IP, giống như số nhà. Nên nó hỏi DNS, cuốn danh bạ của internet. Danh bạ gần bạn không biết, thì câu hỏi chạy lên máy chủ gốc, qua nơi quản lý đuôi chấm com, rồi tới nơi giữ đúng địa chỉ.
+
+Có địa chỉ rồi, máy bạn bắt tay với server. Bạn nghe tôi không? Nghe, còn bạn? Nghe rõ. Xong ba câu đó mới nói chuyện tiếp.
+
+Kế tiếp là khóa đường truyền. Hai bên thống nhất một chìa khóa chung, mà người đứng giữa nghe lén cũng không biết. Đó là chữ S trong HTTPS.
+
+Giờ yêu cầu mới lên đường, chạy qua cáp quang. Server ở châu lục khác thì gần như chắc chắn nó đi dưới đáy biển. Hơn chín mươi chín phần trăm dữ liệu giữa các châu lục đi bằng cáp biển, không phải vệ tinh.
+
+Server trả về HTML. Trình duyệt đọc nó như bản vẽ: dựng khung, tô màu, rồi tải thêm hình và code.
+
+Vậy là trang hiện ra. Lần sau vào lại thường nhanh hơn, vì máy đã nhớ địa chỉ và cất sẵn nhiều thứ. Còn trang quay hoài không ra, là một trong mấy bước này đang kẹt.

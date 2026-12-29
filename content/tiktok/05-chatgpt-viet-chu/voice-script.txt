@@ -1,0 +1,15 @@
+ChatGPT trả lời bạn từng chữ một. Không phải hiệu ứng cho đẹp đâu. Nó tính ra tới đâu, viết tới đó.
+
+Trước hết, câu của bạn bị cắt thành từng mẩu nhỏ, gọi là token. Một token có thể là một từ, hoặc chỉ một phần của từ.
+
+Mỗi token được đổi thành một dãy số dài. Dãy số này giống như tọa độ trên bản đồ: từ nào nghĩa gần nhau thì nằm gần nhau.
+
+Rồi các token nhìn qua nhau. Ví dụ: con mèo không nhảy lên bàn, vì nó mệt. Chữ nó ở đây là con mèo, hay cái bàn? Model tính xem chữ nào liên quan tới chữ nào, rồi nối chúng lại. Bước này tên là attention.
+
+Cứ vậy, qua rất nhiều lớp. Cuối cùng, model không đưa ra câu trả lời. Nó đưa ra một bảng xác suất: chữ tiếp theo có thể là gì. Trời hôm nay rất nóng, rất đẹp, hay rất lạnh?
+
+Nó chọn một chữ, thường là chữ điểm cao, nhưng không phải lúc nào cũng cao nhất. Vì vậy, hỏi hai lần có thể ra hai câu khác nhau.
+
+Rồi nó gắn chữ đó vào cuối câu, và làm lại cho chữ kế tiếp. Mỗi chữ là một vòng như vậy.
+
+Đó cũng là lý do nó có thể nói sai mà nghe rất tự tin. Phần lõi của nó đoán chữ nào hợp lý, chứ không tự biết chữ nào đúng. Chuyện quan trọng, nhớ kiểm tra lại.

@@ -1,0 +1,13 @@
+Đang xem phim, hình tự nhiên mờ đi vài giây, rồi nét lại. Thường đó không phải lỗi. Trình phát đang cứu bạn khỏi cái vòng xoay chờ tải.
+
+Bộ phim không được gửi tới bạn nguyên một cục. Nó được cắt thành từng đoạn ngắn, thường từ hai tới sáu giây.
+
+Mỗi đoạn lại có nhiều bản. Bản nét thì nặng, bản mờ thì nhẹ. Cùng một cảnh, nhiều kích cỡ.
+
+Trình phát vừa chiếu, vừa tải trước vài đoạn để dành. Phần để dành đó gọi là bộ đệm. Trước mỗi đoạn mới, nó nhìn hai thứ: mạng đang nhanh cỡ nào, và bộ đệm còn bao nhiêu giây.
+
+Mạng khỏe, nó lấy bản nét. Bạn bước vào thang máy, mạng yếu, nó đổi sang bản nhẹ cho kịp. Hình mờ đi, nhưng phim không dừng. Ra khỏi thang máy, bộ đệm đầy lại, hình nét trở lại.
+
+Còn một chuyện nữa: khoảng cách. Nếu ai cũng lấy phim từ một kho ở nửa vòng trái đất, đường đi vừa xa vừa dễ nghẽn. Nên phim được chép sẵn ra nhiều kho nhỏ gần người xem, gọi là CDN. Bạn bấm xem, phim đi từ kho gần bạn.
+
+Còn khi màn hình quay vòng, nghĩa là bộ đệm đã cạn. Lúc đó, thử hạ chất lượng xuống một nấc, thường sẽ chạy mượt lại.

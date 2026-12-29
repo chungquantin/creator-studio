@@ -1,0 +1,4 @@
+Nguồn:
+https://devblogs.microsoft.com/oldnewthing/20220816-00/?p=106994
+https://hackaday.com/2025/07/01/one-laptop-manufacturer-had-to-stop-janet-jackson-crashing-laptops
+https://www.cve.org/CVERecord?id=CVE-2022-38392

@@ -1,0 +1,5 @@
+Nếu lấy dữ liệu từ cache mất 1 giây, thì ra tới RAM mất hơn 3 phút, còn xuống SSD mất khoảng 3 ngày rưỡi (tính theo bảng số liệu khoảng năm 2012).
+
+Máy bạn đang có bao nhiêu RAM?
+
+#ram #maytinh #cpu #congnghe #giaithichcongnghe

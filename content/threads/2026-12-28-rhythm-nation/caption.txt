@@ -1,0 +1,7 @@
+Có bài hát mở lên là laptop sập. Nghe như ticket sắp bị đóng vì "cannot reproduce".
+
+Ông Raymond Chen ở Microsoft kể, thời Windows XP có hãng máy tính lớn phát hiện MV Rhythm Nation của Janet Jackson làm crash vài dòng laptop. Máy hãng khác cũng dính. Cái laptop nằm kế bên, không mở gì hết, cũng sập theo.
+
+Bài đó có tần số trùng cộng hưởng của ổ cứng 5400 rpm trong máy. Hãng fix bằng cách lọc bỏ khúc tần số đó lúc phát nhạc.
+
+2022 nó có luôn mã CVE.

@@ -1,0 +1,15 @@
+Bạn quên mật khẩu, web bắt tạo cái mới, chứ không gửi lại cái cũ. Vì nếu làm đúng, chính họ cũng không biết mật khẩu của bạn.
+
+Giả sử web lưu thẳng mật khẩu vào database. Chỉ cần lộ một lần, kẻ trộm đọc được hết. Mà nhiều người lại dùng một mật khẩu cho mọi nơi.
+
+Nên trước khi lưu, mật khẩu phải đi qua một cái máy nghiền, gọi là hàm băm. Bỏ mật khẩu vào, ra một chuỗi ký tự lạ. Đổi đúng một chữ, chuỗi ra khác hẳn. Và cái máy này không có nút chạy ngược.
+
+Lúc bạn đăng nhập, web nghiền lại thứ bạn vừa gõ, rồi so hai chuỗi. Giống nhau thì cho vào.
+
+Nhưng còn một lỗ hổng. Hai người đặt cùng mật khẩu thì ra cùng một chuỗi. Kẻ trộm chỉ cần nghiền sẵn hàng triệu mật khẩu phổ biến, rồi dò.
+
+Cách chặn là thêm muối. Mỗi người được rắc một chuỗi ngẫu nhiên riêng trước khi nghiền. Cùng mật khẩu, giờ ra hai kết quả khác nhau. Bảng nghiền sẵn thành vô dụng.
+
+Cuối cùng, người ta cố tình chọn máy nghiền chạy chậm. Bạn đăng nhập một lần thì không thấy gì. Còn kẻ trộm phải thử hàng tỷ lần, thì rất mệt.
+
+Nên nếu web nào gửi lại đúng mật khẩu cũ cho bạn, hãy đổi ngay, và đừng dùng mật khẩu đó ở đâu nữa.

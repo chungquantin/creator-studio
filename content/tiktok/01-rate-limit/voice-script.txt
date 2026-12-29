@@ -1,0 +1,15 @@
+Bạn bấm gửi liên tục, rồi web báo: chậm lại. Ai quyết định chuyện đó?
+
+Cách đơn giản nhất là cho qua hết. Nhưng chỉ cần một người gửi dồn dập, server phải gánh, và mọi người khác bị chậm theo.
+
+Nên trước server, người ta đặt một cái cổng. Trên cổng có một bình token. Mỗi request muốn qua phải lấy một token.
+
+Bình được châm thêm đều đều, đầy thì dừng. Nhờ vậy, lâu lâu bạn gửi dồn một chút vẫn được.
+
+Còn gửi dồn quá nhanh thì bình cạn. Request tới sau bị trả về mã bốn hai chín: quá nhiều request.
+
+Chờ một chút, có token mới, bạn lại đi tiếp.
+
+Cách này tên là token bucket. Stripe cũng dùng nó để bảo vệ hệ thống của họ.
+
+Lần tới bị báo chậm lại, web chưa hỏng đâu. Bình của bạn hết token thôi.

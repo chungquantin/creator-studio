@@ -1,0 +1,12 @@
+{
+  "name": "creator-studio",
+  "description": "Skills for making and scheduling Vietnamese tech content",
+  "owner": { "name": "chungquantin" },
+  "plugins": [
+    {
+      "name": "creator-mode",
+      "source": "./plugins/creator-mode",
+      "description": "Threads posts and TikTok explainers, from research to a scheduled Buffer post"
+    }
+  ]
+}

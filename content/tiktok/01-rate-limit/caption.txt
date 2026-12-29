@@ -1,0 +1,7 @@
+Web báo "chậm lại" chưa chắc là web hỏng. Có thể bình token của bạn vừa cạn.
+
+Mỗi request lấy 1 token, bình được châm thêm đều đều. Gửi dồn quá nhanh thì nhận mã 429.
+
+Bạn hay bị 429 ở app nào nhất?
+
+#laptrinh #congnghe #systemdesign #ratelimit #hoccungtiktok

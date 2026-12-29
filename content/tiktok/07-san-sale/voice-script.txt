@@ -1,0 +1,15 @@
+Đúng nửa đêm, món hàng còn đúng một cái. Hai người bấm mua cùng lúc. Vì sao có khi cả hai đều thấy đặt thành công?
+
+Nhìn vào trong. Người A hỏi kho: còn mấy cái? Còn một. Cùng lúc đó, người B cũng hỏi. Vẫn còn một. Cả hai đều thấy còn hàng, nên cả hai cùng mua. Một món hàng, hai đơn. Lỗi này tên là race condition.
+
+Cách sửa là gộp hỏi và trừ kho thành một bước, không ai chen vào được. Ai tới trước thì trừ trước, người tới sau thấy số không. Nhiều hệ thống làm bước này trên Redis, vì nó giữ dữ liệu trong RAM, và chạy từng lệnh một.
+
+Hết bán lố. Nhưng còn chuyện thứ hai: đông quá. Rất nhiều người bấm trong cùng một giây, database ghi không kịp.
+
+Nên ai giữ được hàng thì nhận một phiếu, và phiếu đi vào hàng đợi. Phía sau, vài con worker lấy từng phiếu ra xử lý: tạo đơn, thu tiền, báo kho. Khách đông lên thì hàng đợi dài ra, còn database vẫn chạy đều.
+
+Nhiều khi bạn thấy dòng chữ đang xử lý đơn hàng, chính là lúc phiếu của bạn đang xếp hàng.
+
+Bạn trả tiền trễ quá, phần giữ chỗ hết hạn, món hàng quay lại kho cho người khác.
+
+Lần tới săn sale hụt, có thể bạn không hề chậm. Chỉ là có người tới trước bạn vài phần ngàn giây.

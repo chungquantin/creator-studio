@@ -1,0 +1,5 @@
+Còn đúng một món mà hai người cùng đặt được. Lỗi này tên là race condition, và cách sửa là gộp hỏi kho với trừ kho thành một bước.
+
+Bạn từng săn sale hụt món nào tiếc nhất?
+
+#sansale #laptrinh #redis #congnghe #giaithichcongnghe

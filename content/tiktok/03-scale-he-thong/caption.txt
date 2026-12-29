@@ -1,0 +1,7 @@
+Từ 1 server tới cả hệ thống: nhân bản máy, chia tải, tách database, thêm cache.
+
+Đừng xây hết từ ngày đầu. Nghẹt chỗ nào, gỡ chỗ đó.
+
+App của bạn đang nghẹt ở đâu?
+
+#laptrinh #systemdesign #backend #congnghe #hoccungtiktok

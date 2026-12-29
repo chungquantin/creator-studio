@@ -1,0 +1,17 @@
+Mở nhiều app thì máy chậm. Nhưng nhiều khi CPU đâu có mệt. Nó đang ngồi chờ dữ liệu.
+
+CPU nhanh tới mức khó hình dung, nên thử kéo giãn thời gian ra. Lấy dữ liệu từ cache L một, nằm ngay trong nhân, coi như mất một giây. Giống như với tay lấy cây bút trên bàn.
+
+Trong cache không có thì phải ra RAM. Cùng tỷ lệ đó, mất hơn ba phút. Đủ để nấu một gói mì.
+
+Trong RAM không có thì phải xuống ổ SSD. Lần này là khoảng ba ngày rưỡi. Như đặt hàng online rồi ngồi chờ giao.
+
+Còn ổ cứng quay đời cũ? Gần tám tháng.
+
+Mấy con số này tính từ một bảng độ trễ nổi tiếng trong giới lập trình, khoảng năm hai ngàn không trăm mười hai. Ổ SSD bây giờ nhanh hơn, nhưng khoảng cách vẫn rất lớn.
+
+Vì vậy máy tính xếp đồ theo tầng. Thứ hay dùng để gần, thứ ít dùng để xa. Càng gần CPU thì càng nhanh, nhưng càng nhỏ và càng đắt.
+
+Khi RAM đầy, hệ điều hành phải dọn bớt đồ xuống ổ đĩa. Bạn bấm lại tab cũ, nó phải đi lấy lên. Đó là lúc máy khựng lại.
+
+Nên thêm RAM không làm CPU nhanh hơn. Nó chỉ giúp CPU bớt phải đi xa. Máy bạn đang có bao nhiêu RAM?

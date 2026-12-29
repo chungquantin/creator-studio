@@ -1,0 +1,13 @@
+Một server nuôi được bao nhiêu người dùng? Tùy app. Nhưng kiểu gì cũng tới lúc nó chịu không nổi.
+
+Lúc đầu, một máy làm hết: chạy code, giữ dữ liệu, trả lời từng người.
+
+Khách đông lên, cách dễ nhất là mua máy mạnh hơn. Nhưng máy mạnh cỡ nào cũng có giới hạn, và nó chết là cả app chết.
+
+Nên người ta nhân bản ra nhiều máy giống nhau. Phía trước đặt bộ chia tải, chia request cho từng máy.
+
+Giờ tới lượt database nghẹt, vì máy nào cũng hỏi nó. Tách nó ra riêng, rồi thêm bản sao chuyên để đọc.
+
+Câu nào bị hỏi đi hỏi lại thì cất sẵn vào cache, khỏi hỏi database nữa.
+
+Vậy là từ một máy thành cả hệ thống. Đừng xây hết từ ngày đầu. Nghẹt chỗ nào, gỡ chỗ đó.
