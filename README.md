@@ -7,6 +7,7 @@ Vietnamese tech content for Threads [@chunggtin](https://www.threads.com/@chungg
 | Folder | Contents |
 |---|---|
 | `plugins/creator-mode/` | The plugin: `/creator-mode:tech-posts` and `/creator-mode:tech-videos`, with their drawing kits |
+| `plugins/video-making/` | The plugin: `/video-making:voxel-tiktok` for vertical voxel films, and `voice/`, tools that read any script in your own voice on your own computer |
 | `content/tiktok/` | 10 finished videos, each with cover, caption, script, voice and sources. `source/` holds the animation code, `looks/` the first style tests |
 | `content/youtube/` | Long films in English. First one in progress: *Could You Build a Smartphone If You Woke Up in 1950?* |
 | `content/threads/` | 11 posts with image cards and source links, plus the list of used topics |
@@ -30,6 +31,7 @@ To skip the large files, put `GIT_LFS_SKIP_SMUDGE=1` before `git clone`.
 ```bash
 claude plugin marketplace add chungquantin/creator-studio
 claude plugin install creator-mode@creator-studio
+claude plugin install video-making@creator-studio
 ```
 
 If an older copy sits in `~/.claude/skills/creator-mode`, remove it first so the two do not clash.
