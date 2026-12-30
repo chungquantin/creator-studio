@@ -1,0 +1,18 @@
+/* Six Detour logos, each on an 800x800 field. */
+const OG=['#e2703f','#ffb163'],NV=['#232a5c','#4a58a0'],YL=['#f2b233','#ffd976'],TL=['#1f6b72','#55a79f'],RD=['#c9483a','#f08a5a'];
+// thick road-like arrow: path, tip, direction in degrees, width
+function arrow(d,x,y,a,w,c,s,o=16,hw=1.12){const h=k=>`<path d="M0,${-w*hw}L${w*1.25},0L0,${w*hw}z" transform="translate(${x} ${y}) rotate(${a})" fill="${k}" stroke="${k}" stroke-width="${w*.34}" stroke-linejoin="round"/>`;if(s){P(`<g transform="translate(${o} ${o})">`);ln(d,w,s);P(h(s)+'</g>')}ln(d,w,c);P(h(c))}
+const dash=(d,c,w=9)=>P(`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-dasharray="34 30" stroke-linecap="round"/>`);
+const LG=[
+ ['ROAD D',YL,()=>{grp('transform="translate(400 400) scale(1.12) translate(-418 -404)"',()=>{const d='M262,612V196H372C520,196 596,284 596,402C596,520 524,606 452,606';arrow(d,452,606,180,100,INK,'#d9822b',16,.92);dash('M262,596V196H372C520,196 596,284 596,402C596,500 548,572 496,598','#fff3da',11)})}],
+ ['AROUND IT',OG,()=>{arrow('M384,700V600C384,520 606,540 606,404C606,270 384,300 384,214',384,206,-90,84,W0,TE);
+   grp('transform="translate(372 512) scale(1.5)"',()=>{sh('M-86,-2Q-86,-14 -74,-14H74Q86,-14 86,-2V12H-86z','#1c1a35');sh('M-60,-14L-18,-146Q0,-162 18,-146L60,-14z','#d8402f',[['M14,-170H80V0H26z','#7d2136',14]],'<path d="M-80,-52H80V-80H-80zM-80,-104H80V-124H-80z" fill="#fff3da"/>')})}],
+ ['STEPPING OUT',TL,()=>{diamond(330,350,1.12);P('<g transform="translate(330 560) scale(.8)">');for(const q of[SP.walk.la,SP.walk.ra])ln(Q(...q),38,INK);for(const q of[SP.walk.ll,SP.walk.rl])ln(Q(...q),52,INK);P(`<path d="M-57,-332Q-57,-358 -33,-358H33Q57,-358 57,-332V-178H-57z" fill="${INK}"/><circle cx="8" cy="-455" r="76" fill="${INK}"/></g>`);grp('transform="translate(560 706) scale(1)"',()=>sp('walk',{smile:1},{side:'#0f3d47'}))}],
+ ['THE LONG WAY',RD,()=>{const w=72,a='M128,612C390,604 604,480 604,326C604,214 506,166 410,166',b='M410,166C314,166 216,214 216,326C216,468 380,604 566,612';P('<g transform="translate(14 14)">');ln(a,w,'#6d1f38');ln(b,w,'#6d1f38');P('</g>');ln(a,w,W0);
+   P('<g transform="translate(14 14)">');ln('M322,522C392,576 480,606 566,612',w,'#6d1f38');P('</g>');ln('M216,300C216,214 314,166 410,166',w,W0);arrow(b,566,612,2,w,W0,null);P(`<path d="M604,326C604,300 598,276 588,256" stroke="${W0}" stroke-width="${w}" fill="none"/>`)}],
+ ['ROUND TRIP',YL,()=>{const p=a=>[400+276*Math.cos(a*Math.PI/180),404+276*Math.sin(a*Math.PI/180)],[x,y]=p(-150),[u,v]=p(148);arrow(`M${n(x)},${n(y)}A276,276 0 1,1 ${n(u)},${n(v)}`,n(u),n(v),238,62,INK,null);head(394,398,2.35,{smile:1,brow:1,look:[8,2]})}],
+ ['MR. ARROW',OG,()=>{grp('transform="translate(400 412) scale(.86) translate(-432 -420)"',()=>{arrow('M262,690V430Q262,290 402,290H508',520,290,0,190,W0,TE,22,.94);grp('transform="translate(318 306)"',()=>face({look:[8,-4],smile:1},2))})}]];
+S.logos=[2600,1640,()=>{sh('M-20,-20H2620V1660H-20z','#efe0c4');LG.forEach(([t,bg,fn],i)=>{const X=30+(i%3)*857,Y=30+(i/3|0)*800;sh(rr(X,Y,826,770,44),INK,[[el(X+413,Y+300,330,240),'#33305c',90]]);
+  const ic=(cx,cy,r)=>{const id=`l${i}_${r}`;P(`<clipPath id="${id}"><circle cx="${cx}" cy="${cy}" r="${r}"/></clipPath><g clip-path="url(#${id})">`);grp(`transform="translate(${cx-r} ${cy-r}) scale(${r/400})"`,()=>{wash(800,800,...bg);fn()});P('</g>')};
+  ic(X+330,Y+290,230);ic(X+680,Y+230,64);ic(X+680,Y+370,28);const k=.52;word('DETOUR',X+413-width('DETOUR')*k/2,Y+610,k,{f:[{smile:1,brow:1}]});P(`<text x="${X+36}" y="${Y+66}" font-family="Futura" font-weight="700" font-size="40" fill="#f7c23c">${i+1}</text>`)})}];
+LG.forEach(([t,bg,fn],i)=>S['logo-'+(i+1)]=[800,800,()=>{ZF=.6;wash(800,800,...bg);fn()}]);

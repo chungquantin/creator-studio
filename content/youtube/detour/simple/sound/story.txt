@@ -1,0 +1,284 @@
+a -
+c It's Tuesday morning. You wake up in California.
+d But nobody here has heard of California.
+e You have keys, a harmonica and a phone.
+f Your phone says there's no such country.
+h The United States doesn't exist. It never did.
+j No Washington. No Hollywood. / No Apple. No NVIDIA.
+k You ask a taxi driver about Elon Musk.
+l "Is that a perfume?"
+n It's all because of one ship.
+o -
+2a [O] In the early 1400s, China had the biggest fleet on Earth.
+2a3 [O] It carried about 27,000 people.
+2b [O] It sailed as far as Africa.
+2b2 [O] It could probably have reached America. / But China had no reason to try.
+2c [O] Columbus sailed west because he was looking for Asia.
+2c2 [O] China was already in Asia.
+2d So let's change one thing, with one storm.
+2e [T] It's 1432. China and Japan are friends again. / [T] A Chinese ship sets off with gifts for Japan.
+2e4 [T] The storm pushes it across the whole Pacific.
+2e5 [T] Four months later, the hungry crew sees land: America.
+2f People already live here.
+2f2 They've been here for at least 14,000 years.
+2f3 The sailors are just new visitors, with luggage.
+2g The locals feed them, and they sail south to Mexico.
+2g3 Then the wind carries them home.
+2h Back in China, they hand in a report. / It goes in a drawer, and everyone forgets it.
+2i But China's paper money is failing.
+2i2 People want silver.
+2i3 And the sailors brought silver back.
+2i4 So China goes back.
+2j Now jump forward 600 years, to today.
+3a [T] Your breakfast is a duck taco.
+3b [O] In our world, tacos and plum sauce began an ocean apart.
+3b2 [T] Here, they've been together for centuries.
+3b3 It's the best food you've ever had.
+3b4 Your driver knows a way home.
+3c The road opens at moonrise.
+3c2 But you need a ticket.
+3c3 The Lost Property office has them.
+3d You tell Mrs. Quispe that you've lost America.
+3d2 She runs the office. She doesn't believe you.
+3e But she offers you a deal.
+3e2 Bring proof: one thing only America could have made.
+3e3 If anyone else would have made it too, it isn't proof.
+3e4 Do that before moonrise, and you get your ticket home.
+4a You start with the light bulb.
+4a2 [T] But this world already has light bulbs.
+4b How?
+4b2 [O] In our world, Thomas Edison made one in New Jersey.
+4b3 [O] At the same time, Joseph Swan made one in England.
+4c Next, you try the telephone.
+4c2 [O] In 1876, Alexander Graham Bell's lawyer filed a patent.
+4c3 [O] On the very same day, another inventor filed one too.
+4d [O] The airplane? The Wright brothers flew first, in 1903.
+4d2 [O] But they started with kites.
+4e China had kites about 2,000 years ago.
+4e2 [T] Here, kites grew into airplanes.
+4f When the world is ready for an idea, many people have it.
+4f2 Take one inventor away, and another one appears.
+4f3 It might come later, or have a different name.
+4f4 But it still comes. So these aren't proof.
+5a So you try something very American.
+5a2 Your iPhone.
+5b [O] Apple began in California in 1976, with three founders.
+5b2 [O] One of them, Steve Wozniak, built their first computer.
+5b3 [O] It's a famous American story.
+5c [T] But this world has a phone just like it.
+5d [T] It's called Persimmon.
+5d2 [T] Two sisters started it in their aunt's shed.
+5e [T] Every year, they sell a new one.
+5e2 It looks like the old one, but people still line up all night.
+5e3 Cable: extra.
+5f It isn't exactly the same phone. / Its makers have their own taste.
+5f3 But someone was always going to make a phone like this.
+5f4 So the iPhone isn't proof.
+6a What about NVIDIA's computer chips?
+6b [O] Three engineers planned NVIDIA at a Denny's diner.
+6b2 [O] They wanted better graphics for games.
+6b3 [O] In 2025, it became the first company worth $5 trillion.
+6c [O] Chips made to draw dragons turned out to be great at AI.
+6d [O] One founder was Jensen Huang.
+6d1 [O] He was born in Taiwan and moved to America as a boy.
+6d2 [O] As a teenager, he washed dishes at a Denny's.
+6e [T] Here, it's a dumpling house.
+6e2 [T] Three friends meet there late at night.
+6e3 [T] They want to draw better dragons too.
+6f [T] Thirty years later, their chips run the world's AI.
+6f2 This world has its own NVIDIA. So that isn't proof.
+6g It even has a chatbot. It makes mistakes too.
+6h But one thing is different. / [O] In our world, talented people from everywhere moved to America.
+6h2 [O] It wasn't magic. America let many of them in.
+6h3 [T] Here, a lot of them stayed home.
+6h40 [T] So the great laboratories are in China, Peru and Mali.
+7a [O] In our world, Google's first office was a garage.
+7a2 [T] Here, it was a boat.
+7a3 [T] Ask it about the weather, and you get eleven ads for soup.
+7b [O] Amazon started in a house near Seattle, selling books.
+7b2 [T] Here, it started in the Amazon.
+7b3 [T] Your package arrives tomorrow, by parrot. / The parrot wants five stars.
+7c [O] College students in Massachusetts started Facebook.
+7c2 [T] Here, it's called Village. You join to see your friends.
+7c3 [T] Ten years later, you're arguing with someone's uncle.
+7d [T] They have their own Microsoft, too.
+7d2 [T] It still restarts while you're working. / So none of this is proof.
+8a What about a person? You ask about Elon Musk.
+8b [O] He was born in South Africa, to a Canadian mother. / [O] He made his fortune in America.
+8b2 [T] None of those three countries exist here.
+8c [T] So there's no Elon Musk.
+8d [T] But there is Auntie Wu. She makes electric boats.
+8d2 [T] And rockets.
+8d3 [T] She says people will live on Mars in two years. / [T] She's said that for twenty years.
+8d4 [T] Someone online insulted her hat, so she bought the whole website.
+8d5 [T] She posts at 3 a.m.
+8e [T] Half the world thinks she's a genius. The other half has muted her.
+8f -
+8f2 Every world seems to get one.
+9a Time is running out, so you go faster.
+9b0 Hollywood westerns?
+9b [T] Here, they're Easterns. It's the same duel at noon.
+9b2 [T] It's just on the rooftops.
+9c Superman? They have the Monkey King.
+9c2 He can fly, he can't be killed, and he's from the 1500s.
+9d Mickey Mouse? They have a rabbit.
+9e [O] Walt Disney had a rabbit before Mickey. His name was Oswald.
+9e2 [O] Disney lost the rights to Oswald, so he made the mouse.
+9f Basketball? Mexico already had a ball game with a hoop.
+9f2 You had to hit the ball with your hips.
+9g Coca-Cola? They have a fizzy drink from Peru.
+9g2 Its recipe is secret too.
+9h Burgers? They're duck.
+9i Blue jeans? They're red.
+9j [O] The dollar? Its sign was first used for Spanish silver.
+9j2 [T] Here, the money has a rabbit on it.
+9k So none of it is proof.
+10a Then you think of something important: the polio vaccine.
+10b [O] In 1952, nearly 58,000 Americans caught polio. / [O] Parents were afraid of every summer.
+10c [O] In 1955, Jonas Salk's vaccine was ready.
+10c2 [O] People celebrated.
+10d Mrs. Quispe goes to look for it. / She's gone for a long time.
+10d2 [T] Here, a doctor in Peru found one in 1966.
+10e That's eleven years later than in our world.
+10f Mrs. Quispe caught polio during those years.
+10g So inventions do come back. But being late costs lives.
+10g2 So the vaccine isn't proof either.
+11a You take a break, and notice rabbits everywhere.
+11a2 They're even on the money.
+11a3 So you ask Citlali, your taxi driver, why.
+11b [T] In 1433, the Chinese crew walked into Mexico's great market.
+11b2 [T] That's where they found the silver.
+11c [T] But something else happened that night.
+11c2 [T] The Moon came up.
+11c3 [T] Both sides saw the same thing: a rabbit.
+11d [O] In Europe, people see a man in the Moon.
+11d2 [O] In China and in Mexico, people see a rabbit.
+11d3 That's true. As far as we know, neither told the other.
+11d4 Two peoples, an ocean apart, saw the same rabbit.
+11e [O] In our world, they never met.
+11e2 [T] Here, that rabbit started a friendship. So it's on the money.
+12a [T] Citlali takes you to Mexico, to Tenochtitlan.
+12a2 [O] In our world, Spain destroyed this city in 1521.
+12a3 [T] Here, it still stands. / [T] Twenty million people live on the water.
+12b [T] China brought its paper, printing and iron.
+12b2 [T] And fireworks.
+12d The Inca, in Peru, kept records with knots in string.
+12d2 [O] In our world, you go on the Web. / [T] Here, you go on the Knot.
+12e [T] But once a year, the city turns off its lights.
+12f [T] The ships brought smallpox.
+12f2 [T] Nobody here had ever had it before. / [T] It killed more people than anyone could count.
+12g [O] In our world, conquerors came too, and took the land.
+12g2 [T] Here, the survivors had time to recover.
+12h That's not because China was kinder.
+12h2 China had just lost control of Vietnam.
+12h3 America was too far away to control.
+12h4 And the Mongols were on China's border.
+12i [T] China still took some land.
+12i2 [T] Some towns signed one page, and lost their whole coast.
+12i3 [T] Some took 200 years to get it back.
+12j [T] But Tenochtitlan was never conquered. That's the big difference.
+13a New idea: search the land where America should be.
+13a2 You take a very, very fast train, and an old map.
+13b [O] In our world, "Las Vegas" is Spanish for "the meadows".
+13b2 [T] Here, it's just a meadow.
+13c The Grand Canyon is exactly the same. Nobody invented it.
+13d [T] Then the train stops for buffalo.
+13d2 It takes an hour, and you're in a hurry.
+13e [O] In our world, there were tens of millions of buffalo. / [O] By 1889, the United States had only 541 left.
+13e2 [O] The people of the plains lost the animal they depended on.
+13f [T] Here, everyone just waits, and buys a sandwich.
+13g [T] Mount Rushmore has no presidents on it.
+13g2 [O] Before it was carved, the Lakota called it the Six Grandfathers.
+13h [T] Near St. Louis, you find a big capital city: Cahokia.
+13h2 [O] In our world, it was a great city 900 years ago, then it emptied. / [T] Here, people came back.
+13i [T] Washington, D.C. is a marsh. / [T] A heron lives where the Oval Office should be.
+13j Florida is exactly the same.
+13k [T] In Massachusetts, they're having Thanksgiving.
+13k2 Hungry English families came, and the Wampanoag helped. / [O] That happened in our world too.
+13k3 [T] Here, they stayed guests. Every year, they bring the pie.
+13l You've crossed the whole country. America isn't here.
+14a [T] Columbus still arrives, looking for China.
+14a2 If 1432 changed, he shouldn't even exist. / But we liked his hat, so we drew him anyway.
+14a3 [O] In our world, he was wrong. He hadn't found China. / [T] Here, he finds a Chinese bowl. So he's sure this is China.
+14b [T] We drew Cortés, the Spanish conqueror, too.
+14b2 [T] A guard gives him a 30-day visa.
+14b3 [T] So he opens a restaurant.
+14d [O] In our world, 12 million people came through Ellis Island. / [O] They were escaping hunger, war or poverty.
+14e [T] Here, people still had to escape. Some found a home.
+14e2 [T] Others were turned away.
+15a You ask a teacher who won the war. / She asks, "Which one?"
+15b [O] In our world, World War Two killed at least 60 million people.
+15b2 [O] America, the Soviet Union, Britain, China and others fought to end it.
+15c [T] Here, that war never happens. / [T] History changed in 1432, so Adolf Hitler is never born. / [T] There's no Holocaust. No Pearl Harbor. No D-Day.
+15d But removing one man doesn't remove war.
+15e [T] Here, China fought Mexico and Peru over silver. / [T] That war lasted eleven years.
+15e2 [T] Every town on this ocean has a wall of names. / You don't know any of them. They had mothers, too.
+16a Maybe America isn't a thing. Maybe it's an idea.
+16a2 No king. The people write the rules, and run the country.
+16b [T] But they have that here, too.
+16c [T] China once ruled this west coast, from far away.
+16c2 [T] In 1644, its emperor fell.
+16c3 [T] The new emperor taxed tea.
+16c4 [T] So angry people threw the tea into the harbor.
+16d [O] In our world, that happened in Boston. / [O] That tea came from China, too.
+16e [T] They celebrate it every July, with fireworks. / [T] China likes to say it invented those.
+16f [T] Their government has three councils: / [T] the newcomers, the people who were always here, and the river.
+16f2 [T] Yes, the river gets a vote.
+16g [O] America wrote, "All men are created equal."
+16g1 [O] But it kept people enslaved.
+16g2 [O] It has argued about equality ever since.
+16h Is all that arguing the American part? / Mrs. Quispe says no. Everyone argues. / And her office closes at moonrise.
+17a You've tried everything, and none of it is proof. / The sun is going down, and you have no ticket.
+17a2 Maybe there's nothing that only America could make.
+17b So you play your harmonica.
+17b2 -
+17b3 People stop to listen.
+17b4 Nobody here has ever heard this.
+17b5 Citlali asks what it is.
+17c It's the blues.
+17c2 And Mrs. Quispe is listening.
+17d [O] The blues came from Black Americans in the South: / [O] people who had been enslaved, and their children.
+17d2 [O] They had music from Africa, hymns, work songs, and terrible grief.
+17d3 [O] They turned it into something completely new.
+17d4 [O] Jazz, soul, rock and roll, and hip-hop all grew from it.
+17e Someone else can invent the light bulb. / Nobody else could make this.
+17e2 It took those exact people, and everything they lived through.
+17f [T] No European colonies here, so few slave ships sailed.
+17f1 [T] Millions of people were never taken. / Anyone would choose that.
+17f2 [T] They made other music, at home. But not the blues.
+17g So this is your proof. Only America's people made it.
+17g2 Mrs. Quispe agrees.
+17g3 You get your ticket home!
+18a The Moon is almost up. There's time for one last story.
+18b [O] In 1969, Apollo 11 was flying to the Moon.
+18b1 [O] Mission control told the crew an old Chinese legend.
+18b2 [O] A beautiful woman lives on the Moon, with a large rabbit. / [O] They joked that the crew should look for her.
+18c [O] Then two Americans walked on the Moon. / [O] It's one of the best things anyone has ever done.
+18d [T] Here, the first two come from opposite sides of the Pacific.
+18d2 [T] They've each brought a speech. / [T] But they both make rabbit ears instead.
+18e [T] It's the same rabbit their people saw in 1433.
+19a So, what if China had really discovered America first?
+19b One ship, once, changes almost nothing.
+19b2 [O] The Vikings reached Canada in 1021, and little changed.
+19c But if China keeps coming back, the Pacific gets rich first.
+19c2 The food gets better. Disease still comes.
+19c3 China might be kinder than Spain, or it might not. / It had already occupied Vietnam.
+19d You'd still get the light bulb, the phone, even the bomb.
+19d2 But some would come late, and that would cost lives.
+19d3 You'd still get someone like Auntie Wu.
+19e But nobody you've ever heard of would be born. / No Lincoln. No Einstein. No Beyoncé.
+19e2 Not even you.
+19e3 Inventions come back. People don't.
+19f And the people here only exist because our history didn't happen.
+20a On your way to the road home, you pass a TV shop.
+20a2 [T] Here, people wonder about our world.
+20b [T] In their cartoon, a man looks for China and finds us. / [T] He never admits it.
+20b2 [T] Two continents get named after someone else.
+20c [T] They fight about tea, then drink coffee.
+20f [T] They fly to the Moon, and someone mentions the rabbit.
+20f2 [T] Then they leave a flag.
+20g Citlali thinks it's funny. / She just doesn't think anyone would believe it.
+20h It's moonrise. You use your ticket. / And you're home.
+20i [T] Citlali has your harmonica now. / [T] She's still learning.
+20j Look at the Moon tonight. Can you see the rabbit?
+20k -

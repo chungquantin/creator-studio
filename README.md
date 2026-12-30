@@ -10,7 +10,7 @@ Vietnamese tech content for Threads [@chunggtin](https://www.threads.com/@chungg
 | `plugins/video-making/` | The plugin: `/video-making:voxel-tiktok` for vertical voxel films, and `voice/`, tools that read any script in your own voice on your own computer |
 | `voices/` | Tin's voice: recordings, the learned voice, and lines read for finished clips |
 | `content/tiktok/` | 10 finished videos, each with cover, caption, script, voice and sources. `source/` holds the animation code, `looks/` the first style tests |
-| `content/youtube/` | Long films in English. First one in progress: *Could You Build a Smartphone If You Woke Up in 1950?* |
+| `content/youtube/` | Long films in English: the *Detour* channel (`detour/`) and the first film idea, *Could You Build a Smartphone If You Woke Up in 1950?* |
 | `content/threads/` | 11 posts with image cards and source links, plus the list of used topics |
 | `automations/` | Prompts of the two daily tasks that refill the Buffer queues |
 

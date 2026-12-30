@@ -1,0 +1,220 @@
+This is the most powerful computer in the world.
+
+It's 1950, so that isn't hard. You could add up every other computer on Earth, and this would still win. And he's got it in his hand, with four percent battery.
+
+So here's the question. Could you build another one?
+
+He's got a plan. He's going to look it up.
+
+There's no internet. There's no signal, either. The first call from a phone you can hold in your hand is twenty-three years away.
+
+And now it's a very expensive piece of glass.
+
+That's all right. He's used one every day for ten years. How hard can it be?
+
+
+This is Gus. Gus has been fixing radios for thirty years, and people have been lying to him the whole time.
+
+It's a telephone, and a camera, and a map, and every song he's ever liked. Gus nods. Then he asks the question he asks everybody.
+
+How does it work?
+
+Be fair to him. You've probably got one within reach. How does it know where your finger is? Not "it's a touchscreen." How does it know?
+
+We'll come back to that.
+
+Gus has a rule. If you don't know how it works, open it. So he looks for the screw, and there isn't one. He owns two hundred screwdrivers. He puts them all away, and he gets the hammer.
+
+It's the only one in the world. Nobody opens it. Nobody even breathes on it. So Gus writes out a ticket, ties it on with string, and locks the phone in the bottom drawer.
+
+He writes four lines on that ticket. Our guy doesn't read them. Hold on to that.
+
+Because he doesn't need the phone. He knows what's in it. There's a chip, memory, a screen, touch, a camera, a radio and a battery. That's seven parts. Every time one of them exists, a light goes on.
+
+The phone he's copying goes on sale in 2007. So he's got fifty-seven years, and he already knows the answers.
+
+
+Start with the chip. A chip is made of transistors, and transistors already exist. They're about two years old. The trouble is that everybody's making them out of germanium, and he knows that's wrong. It's silicon. They named a valley after it.
+
+In 1950 that valley grows fruit.
+
+So he goes to see some engineers and he tells them. Silicon. And they're very nice about it, because they've thought of silicon. What they'd like to know is how you get it clean enough.
+
+For a transistor, the dirt that's left has to be like one pinch of salt in three freight cars of sugar. And silicon melts at over fourteen hundred degrees, and once it's melted, it attacks nearly any pot you put it in.
+
+So nobody needed to hear what it's made of. They needed to know what to melt it in.
+
+He holds up the sign again.
+
+They get there without him. In May of 1954, at a conference in Ohio, one expert after another explains that silicon transistors are still years away. Then a man from Texas stands up and says he happens to have a few in his pocket.
+
+He plays a record through a germanium transistor, and he dips the transistor in hot oil. The music dies. He swaps in a silicon one. Hot oil again.
+
+And the band plays on.
+
+He was right the whole time. It just didn't help anyone.
+
+By Christmas there's a radio in Gus's window that fits in your pocket. It has four transistors in it. The chip in the drawer has about nineteen billion.
+
+
+Four years later, an engineer named Jack Kilby starts a new job in Texas. In summer everybody goes on vacation, except Jack, who hasn't been there long enough to earn one. So he's alone in the lab with nobody to tell him what to do. And he works out how to put a whole circuit on one piece of material.
+
+That's the chip. It's in everything you own, and it turned up when it did partly because a man had no days off.
+
+One down. It took eight years. At this speed he'll be finished in the year 2006, which is cutting it close.
+
+So he decides to stop waiting for other people.
+
+
+This time he'll make one himself, out of whatever 1965 has got. It only has to do what the real one does. Gus gets a pencil and prices the parts.
+
+Take the memory. The phone in the drawer has about sixty-four billion bits of it. When computer memory first went on sale, it cost around a dollar a bit.
+
+So they agree to make a smaller one.
+
+It is not smaller.
+
+It weighs nine thousand pounds. The front half is batteries. The back half is there so the batteries have something to do. It gets hot enough to fry an egg on, which is the only feature it has that the original doesn't.
+
+It costs everything he's saved. Then it costs everything Gus has saved. And one morning the neon sign is gone from the front of the shop, and Gus says it's being cleaned.
+
+It's ready in the winter of 1965. He drives it once around the block, he parks outside, and he dials.
+
+In the shop, the telephone rings.
+
+And it works. Gus can hear every word, though the window's open, so he could before.
+
+That's the only call it ever makes. And you could already phone people from a car. That had been on sale since 1946.
+
+He works out how long that sign's been at the cleaner's.
+
+Gus comes out and sits down next to him. Neither of them says anything. One of them can't, and the other one doesn't need to.
+
+
+What gets him moving again is a magazine. That April, a chemist from California wrote an article for it. He'd noticed that the number of parts you could fit on a chip was doubling every year, and he thought it might keep going. And if it did, he said, one day you'd get home computers, and cars that control themselves, and "personal portable communications equipment."
+
+That's a phone. He's describing the phone. And he didn't come from the future. He counted.
+
+So our guy counts, too. He starts with the four in the pocket radio, and he doubles it. Eight. Sixteen. Thirty-two.
+
+After thirty-two doublings, he passes seventeen billion.
+
+That's all there is between the radio in the window and the chip in the drawer. It's the same step, thirty-two times. But each one takes a building full of people, and every building needs the one before it to have finished.
+
+You can't skip to the end by knowing what the end looks like.
+
+
+So he stops building, and he starts writing letters. He can't make any of this. But he knows which ideas are going to work, so he can tell the right people not to give up.
+
+He writes to an engineer in England. One day, he says, people will work computers with one finger.
+
+The engineer writes back. He's just built one.
+
+And he explains it, so here's your answer from earlier. Your body carries electricity. When your finger gets close to the glass, it changes the electrical charge there, and the screen measures where. That's how it knows. That's also why it ignores you in most gloves.
+
+He writes to a lab in New Jersey about flat screens. They're already making them.
+
+He writes to another lab in New Jersey about a chip that can see. They've got the drawings on the blackboard.
+
+And in 1970 you can buy memory on a chip. Nobody waited for his letter about that one.
+
+He thought he'd brought the future with him. But it was already here, in pieces, in about a thousand different buildings. And most of those people had never met.
+
+
+Our guy is made of metal and paint. He hasn't changed since 1950. It's easy to forget that isn't true of everybody.
+
+Gus dies in March of 1973. He leaves behind the shop, two hundred screwdrivers, and a ring of keys.
+
+Three weeks later, a man stands on a sidewalk in New York and makes a call from a telephone in his hand. It's the first one ever. And he uses it to ring his biggest rival, to let him know.
+
+Gus would've liked that.
+
+
+That's six out of seven. The only thing left is the battery, and it matters, because when that phone finally goes on sale you charge it for ten hours, and then you can talk for thirty minutes.
+
+But he knows this one. It's printed on the side of every battery he's ever owned. He finds a chemist named Ruth, he sits her down, and he holds up a sign.
+
+She writes it down. Then she looks up.
+
+Lithium and what?
+
+Twenty-three years, and it's the same question.
+
+And it's the right one. Lithium on its own is easy. It wants to give away its electricity so badly that it'll take the building with it. One oil company built a lithium battery in the seventies, and it caught fire so often that the fire department threatened to send them a bill.
+
+A battery needs a second material for the lithium to move into, and out of, over and over, without a fight. And there are a lot of materials in the world.
+
+In 1980, a team at Oxford finds it. I'll tell you what it was in a minute. In 1985, somebody in Japan finds a safer partner for the other side. And in 1991 you can finally walk into a shop and buy one.
+
+Seven out of seven. It took forty-one years, and he didn't light a single one of them.
+
+
+In January of 2007, a man walks out on a stage and takes our guy's phone out of his pocket.
+
+So he goes to check whether they got it right.
+
+"Fault: battery.
+
+Customer says it's the most important thing in the world.
+
+Customer says nobody must ever open it.
+
+What I'd do: open it."
+
+In 1950 Gus didn't know what a chip was. But somebody had walked in with a machine from the future, and was trying to remember what was inside it, while it was right there on the bench.
+
+
+He calls Ruth. And she's honest with him. Nobody in 1950 could have copied the chip. The parts are too small, and there are billions of them. You could stare at it for thirty years.
+
+But a battery isn't really a machine, she says. It's closer to a recipe. And you can find out what's in a recipe.
+
+She opens it up. Please don't do that at home; she's a professional and she still stands well back. She takes a speck of black powder, she cleans it up, and she holds it in a flame.
+
+Red. That's lithium. Chemists have known that color since 1818.
+
+Then she melts a little borax into a bead, like a drop of clear glass, and she touches it to the powder and heats it again.
+
+Blue. And she has to sit down, because any chemist would know that blue. The test is older than the telephone.
+
+Cobalt.
+
+Lithium and cobalt. That's what they found at Oxford in 1980. It had been in the bottom drawer for thirty years by then.
+
+And that wasn't all. There are tiny magnets in there that are far too strong for their size. They're made with a metal called neodymium. People had known about neodymium since 1885. It took until 1984 for anyone to make this magnet out of it.
+
+So there were two answers in that drawer, and nobody had asked it a question.
+
+
+You only get to do this if you're a road sign.
+
+Same night. Same shop.
+
+Same question. How does it work?
+
+He doesn't know. So this time he says so.
+
+And the first thing Gus finds is some very small print. The battery says what's in it, or half of it. It also says how many volts it wants.
+
+Gus has been wiring up dead radios since before the war. He knows what to do with a number like that.
+
+Repair shops do power phones this way today, though not with tools from 1950, and not through a connector smaller than a grain of rice. So I can't promise it'd work. But it's Gus.
+
+
+So, could you build a smartphone if you woke up in 1950?
+
+No. Nobody could. Nobody can now, not on their own. It took thousands of people and thirty-two doublings, and none of them had the whole thing in their head.
+
+But you might make some of it come sooner. You'd have the ingredients for the battery thirty years early. You'd still need the safe partner, and the right liquid in between, and there'd still be fires. You'd have the magnet. And everybody who said it couldn't be done could come and look at it.
+
+How much sooner? Honestly, no one knows. It could be ten years. It could be two.
+
+The first time, he told people what he remembered, and all he remembered was the outside. The best thing he brought with him was the thing he wouldn't let anyone touch.
+
+
+There's one thing left, and it's Gus's idea. He's been told it's a telephone. So he picks it up, and he holds it to his ear.
+
+And he takes out a new ticket.
+
+"Fault: no signal.
+
+Come back in twenty-three years."
