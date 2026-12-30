@@ -35,4 +35,4 @@ Put lines that share one thought in the same passage: they flow better, and very
 
 The score judges tone of voice, not words, and a cut can land on the wrong pause. Listen to every line before publishing.
 
-Recordings and `voices/` are ignored by git on purpose: with them, anyone could sound like you.
+Whoever has your recordings or `VOICE.npz` can sound like you, so think before putting them in a public repository. Tin's own are in [voices/](../../../voices/).

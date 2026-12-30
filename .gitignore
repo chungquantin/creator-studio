@@ -3,7 +3,3 @@ node_modules/
 .impeccable/
 stills/
 *.tmp
-# Learned voices and raw recordings let anyone sound like their owner.
-*.npz
-voices/
-takes/

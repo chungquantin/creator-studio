@@ -8,6 +8,7 @@ Vietnamese tech content for Threads [@chunggtin](https://www.threads.com/@chungg
 |---|---|
 | `plugins/creator-mode/` | The plugin: `/creator-mode:tech-posts` and `/creator-mode:tech-videos`, with their drawing kits |
 | `plugins/video-making/` | The plugin: `/video-making:voxel-tiktok` for vertical voxel films, and `voice/`, tools that read any script in your own voice on your own computer |
+| `voices/` | Tin's voice: recordings, the learned voice, and lines read for finished clips |
 | `content/tiktok/` | 10 finished videos, each with cover, caption, script, voice and sources. `source/` holds the animation code, `looks/` the first style tests |
 | `content/youtube/` | Long films in English. First one in progress: *Could You Build a Smartphone If You Woke Up in 1950?* |
 | `content/threads/` | 11 posts with image cards and source links, plus the list of used topics |
@@ -51,6 +52,7 @@ The files in `automations/` are copies for reference. To use one on another comp
 
 ## Before making this public
 
+- `voices/` lets anyone make a computer sound like Tin.
 - `plugins/creator-mode/buffer.md` has the Buffer organization and channel IDs. They are not passwords, but they are specific to these accounts.
 - Scheduled posts that are not out yet can be read here.
 - Photos on some Threads cards are CC BY or CC BY-SA. Keep the credit line on each card.
